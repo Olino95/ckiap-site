@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — CKIAP</title>
+<meta name="description" content="Contacter le CKIAP, club de karaté de L'Isle-Adam Parmain.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><span class="kanji">空</span>CKIAP</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="club.html">Le CKIAP</a></li>
+      <li><a href="cours.html">Cours &amp; Planning</a></li>
+      <li><a href="equipe.html">Équipe</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Nous rejoindre</a>
+  </nav>
+</header>
+
+<section class="hero" style="padding:80px 0 70px;">
+  <div class="kanji-watermark">連絡</div>
+  <div class="container hero-inner">
+    <p class="eyebrow">Nous rejoindre</p>
+    <h1>Envie d'en savoir<br><em>plus</em> ou d'adhérer ?</h1>
+    <p class="lead">Que vous souhaitiez simplement vous renseigner ou rejoindre le club, l'équipe du CKIAP vous répond avec plaisir.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container grid-2">
+    <div>
+      <p class="eyebrow">Formulaire</p>
+      <h2>Nous écrire</h2>
+      <form class="contact-form" onsubmit="return false;">
+        <div>
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="discipline">Discipline concernée</label>
+          <select id="discipline" name="discipline">
+            <option>Karaté enfants</option>
+            <option>Karaté ados / adultes</option>
+            <option>Karaté Défense Training</option>
+            <option>Kali De Campo Eskrima</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Votre demande, vos disponibilités..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <p class="num">Coordonnées</p>
+      <h3>CKIAP</h3>
+      <p>Mairie de l'Isle-Adam<br>45, Grande Rue<br>95290 L'Isle-Adam</p>
+      <p>E-mail : ckiapkarate@hotmail.com</p>
+      <p class="num" style="margin-top:24px;">Cours</p>
+      <p>Dojo et Mini-Dojo<br>Centre Sportif Amélie Mauresmo<br>Allée du Docteur Jean Cailleux, L'Isle-Adam</p>
+      <p class="num" style="margin-top:24px;">Suivez le club</p>
+      <p><a href="https://www.instagram.com/ckiapkarate/">Instagram — @ckiapkarate</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:12px;"><span class="kanji">空</span>CKIAP</a>
+        <p style="max-width:320px;color:var(--washi-dim);font-size:.92rem;">Club de Karaté de l'Isle-Adam Parmain, affilié à la Fédération Française de Karaté.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="club.html">Le CKIAP</a></li>
+          <li><a href="cours.html">Cours &amp; Planning</a></li>
+          <li><a href="equipe.html">Équipe</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mairie de l'Isle-Adam — 45 Grande Rue, 95290 L'Isle-Adam</li>
+          <li>ckiapkarate@hotmail.com</li>
+          <li><a href="https://www.instagram.com/ckiapkarate/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CKIAP. Tous droits réservés.</span>
+      <span>Karaté Shotokan — FFKarate</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
